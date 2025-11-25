@@ -172,14 +172,14 @@ export const SponsorMemberShipForm = () => {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="col-span-2 space-y-8 md:col-span-1"
+        className="w-full space-y-4 sm:space-y-5 md:space-y-6"
       >
         <h2 className="mb-6 font-montserrat text-xl text-primary sm:text-2xl md:text-3xl">
           Sponsor Platform{" "}
           <span className="text-secondary">Membership Form</span>
         </h2>
         {/* Sponsor Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Sponsor Information</CardTitle>
           </CardHeader>
@@ -293,7 +293,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Sponsor Type */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Sponsor Type</CardTitle>
           </CardHeader>
@@ -349,7 +349,7 @@ export const SponsorMemberShipForm = () => {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Sponsorship Goals and Interests</CardTitle>
           </CardHeader>
@@ -443,7 +443,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Sponsorship Tier */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Sponsorship Tier</CardTitle>
           </CardHeader>
@@ -508,7 +508,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Sponsorship Options */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Sponsorship Options</CardTitle>
           </CardHeader>
@@ -597,7 +597,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* CSR and Sustainability */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>CSR and Sustainability</CardTitle>
           </CardHeader>
@@ -670,7 +670,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Marketing and Branding Preferences */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Marketing and Branding Preferences</CardTitle>
           </CardHeader>
@@ -706,8 +706,8 @@ export const SponsorMemberShipForm = () => {
                                   const updatedValue = checked
                                     ? [...(field.value || []), option]
                                     : field.value?.filter(
-                                        (value) => value !== option,
-                                      ) || [];
+                                      (value) => value !== option,
+                                    ) || [];
                                   field.onChange(updatedValue);
                                 }}
                               />
@@ -775,7 +775,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Impact and Reporting Requirements */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Impact and Reporting Requirements</CardTitle>
           </CardHeader>
@@ -812,8 +812,8 @@ export const SponsorMemberShipForm = () => {
                                   const updatedValue = checked
                                     ? [...(field.value || []), metric]
                                     : field.value?.filter(
-                                        (value) => value !== metric,
-                                      ) || [];
+                                      (value) => value !== metric,
+                                    ) || [];
                                   field.onChange(updatedValue);
                                 }}
                               />
@@ -894,7 +894,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Additional Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Additional Information</CardTitle>
           </CardHeader>
@@ -937,7 +937,7 @@ export const SponsorMemberShipForm = () => {
         </Card>
 
         {/* Terms and Conditions */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Terms and Conditions</CardTitle>
           </CardHeader>

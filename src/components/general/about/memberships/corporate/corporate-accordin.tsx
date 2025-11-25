@@ -7,7 +7,7 @@ import {
 
 export const CorporateAccordin = () => {
   return (
-    <div className="col-span-2 w-full lg:col-span-1">
+    <div className="w-full">
       <h2 className="mb-6 font-montserrat text-xl text-primary sm:text-2xl md:text-3xl">
         Corporate Platform <span className="text-secondary">Benefits</span>
       </h2>

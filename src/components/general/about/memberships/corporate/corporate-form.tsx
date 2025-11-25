@@ -155,14 +155,14 @@ export const CorporateMembershipForm = () => {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="col-span-2 space-y-8 md:col-span-1"
+        className="w-full space-y-4 sm:space-y-5 md:space-y-6"
       >
         <h2 className="mb-6 font-montserrat text-xl text-primary sm:text-2xl md:text-3xl">
           Corporate Platform{" "}
           <span className="text-secondary">Membership Form</span>
         </h2>
         {/* Personal Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Personal Information</CardTitle>
           </CardHeader>
@@ -240,7 +240,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Institution Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Institution Information</CardTitle>
           </CardHeader>
@@ -497,7 +497,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Partnership Interest */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Partnership Interest</CardTitle>
           </CardHeader>
@@ -593,7 +593,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* CSR and Sustainability */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>
               Corporate Social Responsibility (CSR) and Sustainability
@@ -664,7 +664,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Verification and Documentation */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Verification and Documentation</CardTitle>
           </CardHeader>
@@ -774,7 +774,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Marketing and Engagement */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Marketing and Engagement</CardTitle>
           </CardHeader>
@@ -870,7 +870,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Additional Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Additional Information</CardTitle>
           </CardHeader>
@@ -930,7 +930,7 @@ export const CorporateMembershipForm = () => {
         </Card>
 
         {/* Terms and Conditions */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Terms & Conditions</CardTitle>
           </CardHeader>

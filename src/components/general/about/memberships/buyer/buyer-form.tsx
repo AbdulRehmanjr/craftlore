@@ -103,13 +103,13 @@ export const BuyerMembershipForm = () => {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="col-span-2 space-y-6 md:col-span-1"
+        className="w-full space-y-4 sm:space-y-5 md:space-y-6"
       >
         <h2 className="mb-6 font-montserrat text-xl text-primary sm:text-2xl md:text-3xl">
           Buyer Platform <span className="text-secondary">Membership Form</span>
         </h2>
         {/* Personal Information */}
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Personal Information</CardTitle>
           </CardHeader>
@@ -186,7 +186,7 @@ export const BuyerMembershipForm = () => {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Buyer Type</CardTitle>
           </CardHeader>
@@ -225,7 +225,7 @@ export const BuyerMembershipForm = () => {
 
         {form.watch("buyerType") != "Individual Consumer" && (
           <>
-            <Card>
+            <Card className="w-full">
               <CardHeader>
                 <CardTitle>Business/Organization Information</CardTitle>
               </CardHeader>
@@ -378,8 +378,8 @@ export const BuyerMembershipForm = () => {
                               const updatedValue = checked
                                 ? [...(field.value ?? []), product]
                                 : (field.value?.filter(
-                                    (value) => value !== product,
-                                  ) ?? []);
+                                  (value) => value !== product,
+                                ) ?? []);
                               field.onChange(updatedValue);
                             }}
                           />
@@ -517,8 +517,8 @@ export const BuyerMembershipForm = () => {
                               const updatedValue = checked
                                 ? [...(field.value ?? []), preference]
                                 : (field.value?.filter(
-                                    (value) => value !== preference,
-                                  ) ?? []);
+                                  (value) => value !== preference,
+                                ) ?? []);
                               field.onChange(updatedValue);
                             }}
                           />
@@ -559,7 +559,7 @@ export const BuyerMembershipForm = () => {
           </>
         )}
 
-        <Card>
+        <Card className="w-full">
           <CardHeader>
             <CardTitle>Additional Information</CardTitle>
           </CardHeader>
